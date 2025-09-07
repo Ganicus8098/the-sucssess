@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru-en">
+
+<head>
+	<title>HomePage</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<!-- <style>body{opacity: 0;}</style> -->
+	<link rel="stylesheet" href="css/style.min.css?_v=20250907221955">
+	<link rel="icon" type="image/png" href="img/favicons/favicon-96x96.webp" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="img/favicons/favicon.svg" />
+	<link rel="shortcut icon" href="img/favicons/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.webp" />
+	<link rel="manifest" href="img/favicons/site.webmanifest" />
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header data-scroll="120" data-scroll-show="500" class="header _header-scroll _header-show">
+			<div class="header__container">
+				<a href="#" class="header__logo logo">
+					<div class="logo__picture">
+						<img src="img/header/header-logo.svg" alt="The picture of company's icon" class="logo__image">
+					</div>
+				</a>
+				<div class="header__menu menu">
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item"><a href="index.html" class="menu__link menu__link-col-mod">Главная</a></li>
+							<li class="menu__item"><a href="#" data-goto-header data-goto=".about-us" data-goto-speed="3500" class="menu__link">О
+									нас</a></li>
+							<li class="menu__item"><a href="#" data-goto-header data-goto=".become" data-goto-speed="3500" class="menu__link">Станьте
+									учителем</a></li>
+							<li class="menu__item"><a href="#" data-goto-header data-goto=".our-courses" data-goto-speed="3500" class="menu__link">Курсы</a></li>
+							<li class="menu__item menu__item-sub-menu">
+								<a href="#" class="menu__link menu__link-check">Странницы
+									<svg class="menu__icon-checkdown">
+										<use xlink:href="img/icons/icons.svg#check-arrow-down"></use>
+									</svg>
+								</a>
+								<ul class="menu__list-sub-menu">
+									<li>
+										<a data-goto=".our-facilities" data-goto-speed="3500" class="menu__item-submenu" href="#">Школьные удобства
+										</a>
+									</li>
+									<li>
+										<a href="#" data-goto=".teachers" data-goto-speed="3500" class="menu__item-submenu">Наши
+											преподаватели
+										</a>
+									</li>
+									<li>
+										<a href="error.html" class="menu__item-submenu">Наш блог</a>
+									</li>
+									<li>
+										<a href="#" data-goto-header data-goto=".reviews" data-goto-speed="3500" class="menu__item-submenu">Отзывы
+										</a>
+									</li>
+								</ul>
+							</li>
+						</ul>
+					</nav>
+					<button type="button" class="menu__icon icon-menu"><span></span></button>
+				</div>
+				<a href="#" data-da=".menu__body,767.98,2" data-popup="#popup-contacts" class="header__link-contact">Контакты</a>
+			</div>
+		</header>
+		<div id="popup-contacts" aria-hidden="true" class="popup">
+			<div class="popup__wrapper">
+				<div class="popup__content">
+					<button data-close type="button" class="popup__close">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+							<path d="M15.5492 1.79917C16.2814 1.06694 17.4686 1.06694 18.2008 1.79917C18.9331 2.5314 18.9331 3.71859 18.2008 4.45082L12.7069 9.94475C12.6764 9.97525 12.6764 10.0247 12.7069 10.0552L18.2008 15.5492C18.9331 16.2814 18.9331 17.4686 18.2008 18.2008C17.4686 18.9331 16.2814 18.9331 15.5492 18.2008L10.0552 12.7069C10.0247 12.6764 9.97525 12.6764 9.94475 12.7069L4.45082 18.2008C3.71859 18.9331 2.5314 18.9331 1.79917 18.2008C1.06694 17.4686 1.06694 16.2814 1.79917 15.5492L7.29312 10.0552C7.32362 10.0247 7.32362 9.97525 7.29312 9.94475L1.79917 4.45082C1.06694 3.71859 1.06694 2.5314 1.79917 1.79917C2.5314 1.06694 3.71859 1.06694 4.45082 1.79917L9.94475 7.29312C9.97525 7.32362 10.0247 7.32362 10.0552 7.29312L15.5492 1.79917Z" fill="#FE5D37" />
+						</svg>
+					</button>
+					<div class="popup__text">
+						<div class="popup__main-text">
+							<p>
+								Хотите узнать больше о наших курсах и программах?
+								Позвоните или напишите нам прямо сейчас — и мы поможем подобрать обучение именно для вас!
+							</p>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Телефоны</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item"><a href="tel:998946485259" class="popup__link-phone">+998 94 648 52 59</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777572" class="popup__link-phone">+998 90 777 75 72</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777571" class="popup__link-phone">+998 90 777 75 71</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Почта</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<a href="mailto:formulauspeha@gmail.com" class="popup__link-mail">formulauspeha@gmail.com</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Адрес</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<p>ул. Шота Руставели, 75А, г. Ташкент</p>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Соцсети</h2>
+							</div>
+							<div class="popup__socials socials">
+								<ul class="socials__list">
+									<li class="socials__item">
+										<a href="https://www.instagram.com/" class="socials__link-icon">
+											<svg class="socials__inst-circle-icon">
+												<use xlink:href="img/icons/icons.svg#inst-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.facebook.com/" class="socials__link-icon">
+											<svg class="socials__face-circle-icon">
+												<use xlink:href="img/icons/icons.svg#face-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://web.telegram.org/" class="socials__link-icon">
+											<svg class="socials__tel-circle-icon">
+												<use xlink:href="img/icons/icons.svg#tel-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://x.com/" class="socials__link-icon">
+											<svg class="socials__twit-circle-icon">
+												<use xlink:href="img/icons/icons.svg#twit-circle"></use>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="popup-teach-contacts" aria-hidden="true" class="popup">
+			<div class="popup__wrapper">
+				<div class="popup__content">
+					<button data-close type="button" class="popup__close">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+							<path d="M15.5492 1.79917C16.2814 1.06694 17.4686 1.06694 18.2008 1.79917C18.9331 2.5314 18.9331 3.71859 18.2008 4.45082L12.7069 9.94475C12.6764 9.97525 12.6764 10.0247 12.7069 10.0552L18.2008 15.5492C18.9331 16.2814 18.9331 17.4686 18.2008 18.2008C17.4686 18.9331 16.2814 18.9331 15.5492 18.2008L10.0552 12.7069C10.0247 12.6764 9.97525 12.6764 9.94475 12.7069L4.45082 18.2008C3.71859 18.9331 2.5314 18.9331 1.79917 18.2008C1.06694 17.4686 1.06694 16.2814 1.79917 15.5492L7.29312 10.0552C7.32362 10.0247 7.32362 9.97525 7.29312 9.94475L1.79917 4.45082C1.06694 3.71859 1.06694 2.5314 1.79917 1.79917C2.5314 1.06694 3.71859 1.06694 4.45082 1.79917L9.94475 7.29312C9.97525 7.32362 10.0247 7.32362 10.0552 7.29312L15.5492 1.79917Z" fill="#FE5D37" />
+						</svg>
+					</button>
+					<div class="popup__text">
+						<div class="popup__main-text">
+							<p>
+								Хотите стать учителем нашего учебного центра?
+								Позвоните или напишите нам прямо сейчас — и получите подробную информацию о вакансиях и возможностях
+								работы в нашем центре. Мы рады новым талантам!
+							</p>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Телефоны</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item"><a href="tel:998946485259" class="popup__link-phone">+998 94 648 52 59</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777572" class="popup__link-phone">+998 90 777 75 72</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777571" class="popup__link-phone">+998 90 777 75 71</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Почта</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<a href="mailto:formulauspeha@gmail.com" class="popup__link-mail">formulauspeha@gmail.com</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Адрес</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<p>ул. Шота Руставели, 75А, г. Ташкент</p>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Соцсети</h2>
+							</div>
+							<div class="popup__socials socials">
+								<ul class="socials__list">
+									<li class="socials__item">
+										<a href="https://www.instagram.com/" class="socials__link-icon">
+											<svg class="socials__inst-circle-icon">
+												<use xlink:href="img/icons/icons.svg#inst-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.facebook.com/" class="socials__link-icon">
+											<svg class="socials__face-circle-icon">
+												<use xlink:href="img/icons/icons.svg#face-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://web.telegram.org/" class="socials__link-icon">
+											<svg class="socials__tel-circle-icon">
+												<use xlink:href="img/icons/icons.svg#tel-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://x.com/" class="socials__link-icon">
+											<svg class="socials__twit-circle-icon">
+												<use xlink:href="img/icons/icons.svg#twit-circle"></use>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<main class="page-culture">
+			<div class="culture">
+				<div class="culture__head-picture head-picture">
+					<div class="head-picture__image-item">
+						<img src="img/pages/0-about/bg-header.webp" alt="The picture of beautiful young girl" class="head-picture__image">
+					</div>
+					<div class="head-picture__titles">
+						<div class="head-picture__title">
+							<h1>Работа и культурная деятельность</h1>
+						</div>
+						<div class="head-picture__text">
+							<p>Мы объединяем обучение, творчество и культурные события!</p>
+						</div>
+						<div class="head-picture__srokes">
+							<span class="head-picture__subtitle head-picture__subtitle-culture">Главная / </span>
+							<span class="head-picture__sub-title">О нашей деятельности</span>
+						</div>
+					</div>
+				</div>
+				<!--
+            <div class="culture__bg-item bg-item bg-item-about">
+               <div class="bg-item__title">
+                  <h1>Работа и культурная деятельность</h1>
+               </div>
+               <div class="bg-item__text">
+                  <p>
+                     Мы объединяем обучение, творчество и культурные события
+                  </p>
+               </div>
+               <div class="bg-item__srokes">
+                  <span class="bg-item__subtitle bg-item__subtitle-culture">Главная / </span>
+                  <span class="bg-item__sub-title">О нашей работе и культурной деятельности</span>
+               </div>
+            </div>
+            -->
+				<div class="culture__container">
+					<div class="culture__titles-item titles-item titles-item-culture">
+						<div class="titles-item__title titles-item__title-culture _anim-items _anim-no-hide">
+							<h2>Культурная жизнь центра</h2>
+						</div>
+						<div class="titles-item__text titles-item__text-culture _anim-items _anim-no-hide">
+							<p>
+								Наш учебный центр — это не только качественное обучение, но и пространство для развития
+								личности. Мы стремимся сделать процесс учёбы интересным и вдохновляющим, поэтому сочетаем
+								занятия с культурными и творческими мероприятиями.
+							</p>
+						</div>
+					</div>
+					<div class="culture__card-items">
+						<div class="culture__card-item _anim-items _anim-no-hide">
+							<div class="card-culture card-culture_lessons">
+								<div class="card-culture__image-item">
+									<img src="img/pages/1-сulture/image-1.webp" alt="The picture of a teacher and children at the table in a classroom" class="card-culture__image">
+								</div>
+								<div class="card-culture__content">
+									<div class="card-culture__icon-block">
+										<div class="card-culture__icon-item">
+											<img src="img/pages/1-сulture/open-lesson.svg" alt="The icon of open lessons" class="card-culture__icon">
+										</div>
+									</div>
+									<div class="card-culture__body">
+										<div class="card-culture__title">
+											<h3>Открытые уроки</h3>
+										</div>
+										<div class="card-culture__text">
+											<p>Практические занятия с разбором тем и обратной связью</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="culture__card-item _anim-items _anim-no-hide">
+							<div class="card-culture card-culture_master-class">
+								<div class="card-culture__image-item">
+									<img src="img/pages/1-сulture/image-2.webp" alt="The picture of the children are at the master-class lesson" class="card-culture__image">
+								</div>
+								<div class="card-culture__content">
+									<div class="card-culture__icon-block">
+										<div class="card-culture__icon-item">
+											<img src="img/pages/1-сulture/master-class.svg" alt="The icon of master-class" class="card-culture__icon">
+										</div>
+									</div>
+									<div class="card-culture__body">
+										<div class="card-culture__title">
+											<h3>Мастер‑классы</h3>
+										</div>
+										<div class="card-culture__text">
+											<p>Тема за 90 минут: знания, примеры и мини‑практика</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="culture__card-item _anim-items _anim-no-hide">
+							<div class="card-culture card-culture_music">
+								<div class="card-culture__image-item">
+									<img src="img/pages/1-сulture/image-3.webp" alt="The picture of children are at the concert of classic music" class="card-culture__image">
+								</div>
+								<div class="card-culture__content">
+									<div class="card-culture__icon-block">
+										<div class="card-culture__icon-item">
+											<img src="img/pages/1-сulture/culture.svg" alt="The icon of culture" class="card-culture__icon">
+										</div>
+									</div>
+									<div class="card-culture__body">
+										<div class="card-culture__title">
+											<h3>Культурные вечера</h3>
+										</div>
+										<div class="card-culture__text">
+											<p>Встречи, лекции и дискуссии, развивающие кругозор</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="culture__card-item _anim-items _anim-no-hide">
+							<div class="card-culture card-culture_excursion">
+								<div class="card-culture__image-item">
+									<img src="img/pages/1-сulture/image-4.webp" alt="The picture of the children at the excursion in a museum" class="card-culture__image">
+								</div>
+								<div class="card-culture__content">
+									<div class="card-culture__icon-block">
+										<div class="card-culture__icon-item">
+											<img src="img/pages/1-сulture/excursion.svg" alt="The icon of excursion" class="card-culture__icon">
+										</div>
+									</div>
+									<div class="card-culture__body">
+										<div class="card-culture__title">
+											<h3>Экскурсии и поездки</h3>
+										</div>
+										<div class="card-culture__text">
+											<p>Познавательные маршруты и проекты вне класса</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer class="footer">
+			<div class="footer__container">
+				<div class="footer__widgets widgets">
+					<div class="widgets__info-items">
+						<div class="widgets__title">
+							<h2>Свяжитесь с нами</h2>
+						</div>
+						<ul class="widgets__list-adress">
+							<li>
+								<p>ул. Шота Руставели, 75А, г. Ташкент</p>
+							</li>
+							<li class="widgets__item"><a href="tel:998946485259" class="widgets__link widgets__link-phone">+998 94
+									648 52 59</a></li>
+							<li class="widgets__item"><a href="mailto:ganicus8098@gmail.com" class="widgets__link widgets__link-email">ganicus8098@gmail.com</a></li>
+						</ul>
+						<div class="widgets__socials socials">
+							<ul class="socials__list">
+								<li class="socials__item">
+									<a href="https://www.instagram.com/" class="socials__link">
+										<svg class="socials__instagram-icon">
+											<use xlink:href="img/icons/icons.svg#inst-circle"></use>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://www.facebook.com/" class="socials__link">
+										<svg class="socials__facebook-icon">
+											<use xlink:href="img/icons/icons.svg#face-circle"></use>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://web.telegram.org/" class="socials__link">
+										<svg class="socials__telegram-icon">
+											<use xlink:href="img/icons/icons.svg#tel-circle"></use>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://x.com/" class="socials__link">
+										<svg class="socials__twitter-icon">
+											<use xlink:href="img/icons/icons.svg#twit-circle"></use>
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="widgets__link-items">
+						<div class="widgets__title">
+							<h2>Быстрые ссылки</h2>
+						</div>
+						<ul class="widgets__list">
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">О
+									нас</a></li>
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">Наши
+									услуги</a></li>
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">Политика
+									конфиденциальности</a></li>
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">Условия
+									и положения</a>
+							</li>
+						</ul>
+					</div>
+					<div class="widgets__newsletter-items">
+						<div class="widgets__title widgets__title-newsletter">
+							<h2>Рассылка новостей</h2>
+						</div>
+						<div class="widgets__text">
+							<p>Развивайтесь каждый день! Подпишитесь на рассылку и начните получать полезные материалы уже завтра.
+							</p>
+						</div>
+						<div class="widgets__search">
+							<div class="widgets__form">
+								<form class="form" action="#" method="get">
+									<div class="form__mail-item">
+										<input autocomplete="off" data-error="Введен не верный E-mail" data-required="email" type="text" name="form[]" placeholder="Ваша почта" class="input">
+									</div>
+									<button class="form__btn-submit btn-submit" type="submit">Регистрация</button>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__line-item"></div>
+				<div class="footer__basement">
+					<div class="footer__info-content">
+						<a href="#" class="footer__link-name">Формула Успеха</a>
+						<div class="footer__text">
+							<p>Все права защищены.</p>
+						</div>
+						<div class="footer__text-item">
+							<p>Разработано</p>
+							<a href="https://ganicus8098.github.io/my-portfo/" class="footer__link-dev">
+								<div class="footer__image-item">
+									<img src="img/footer/dev-logo.svg" alt="The picture of web-site developer company" class="footer__image">
+								</div>
+							</a>
+						</div>
+					</div>
+					<div class="footer__info-items info-items">
+						<ul class="info-items__list">
+							<li class="info-items__items">
+								<a href="#" class="info-items__link">Главная</a>
+							</li>
+							<li class="info-items__items">
+								<a href="error.html" class="info-items__link">Файлы cookie</a>
+							</li>
+							<li class="info-items__items">
+								<a href="error.html" class="info-items__link">Помощь</a>
+							</li>
+							<li class="info-items__items">
+								<a href="error.html" class="info-items__link">
+									<span>FQA</span>s
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js?_v=20250907221955"></script>
+</body>
+
+</html>

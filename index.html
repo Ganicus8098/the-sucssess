@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="ru-en">
+
+<head>
+	<title>HomePage</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<!-- <style>body{opacity: 0;}</style> -->
+	<link rel="stylesheet" href="css/style.min.css?_v=20250907221955">
+	<link rel="icon" type="image/png" href="img/favicons/favicon-96x96.webp" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="img/favicons/favicon.svg" />
+	<link rel="shortcut icon" href="img/favicons/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.webp" />
+	<link rel="manifest" href="img/favicons/site.webmanifest" />
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header data-scroll="120" data-scroll-show="500" class="header _header-scroll _header-show">
+			<div class="header__container">
+				<a href="#" class="header__logo logo">
+					<div class="logo__picture">
+						<img src="img/header/header-logo.svg" alt="The picture of company's icon" class="logo__image">
+					</div>
+				</a>
+				<div class="header__menu menu">
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item"><a href="index.html" class="menu__link menu__link-col-mod">Главная</a></li>
+							<li class="menu__item"><a href="#" data-goto-header data-goto=".about-us" data-goto-speed="3500" class="menu__link">О
+									нас</a></li>
+							<li class="menu__item"><a href="#" data-goto-header data-goto=".become" data-goto-speed="3500" class="menu__link">Станьте
+									учителем</a></li>
+							<li class="menu__item"><a href="#" data-goto-header data-goto=".our-courses" data-goto-speed="3500" class="menu__link">Курсы</a></li>
+							<li class="menu__item menu__item-sub-menu">
+								<a href="#" class="menu__link menu__link-check">Странницы
+									<svg class="menu__icon-checkdown">
+										<use xlink:href="img/icons/icons.svg#check-arrow-down"></use>
+									</svg>
+								</a>
+								<ul class="menu__list-sub-menu">
+									<li>
+										<a data-goto=".our-facilities" data-goto-speed="3500" class="menu__item-submenu" href="#">Школьные удобства
+										</a>
+									</li>
+									<li>
+										<a href="#" data-goto=".teachers" data-goto-speed="3500" class="menu__item-submenu">Наши
+											преподаватели
+										</a>
+									</li>
+									<li>
+										<a href="error.html" class="menu__item-submenu">Наш блог</a>
+									</li>
+									<li>
+										<a href="#" data-goto-header data-goto=".reviews" data-goto-speed="3500" class="menu__item-submenu">Отзывы
+										</a>
+									</li>
+								</ul>
+							</li>
+						</ul>
+					</nav>
+					<button type="button" class="menu__icon icon-menu"><span></span></button>
+				</div>
+				<a href="#" data-da=".menu__body,767.98,2" data-popup="#popup-contacts" class="header__link-contact">Контакты</a>
+			</div>
+		</header>
+		<div id="popup-contacts" aria-hidden="true" class="popup">
+			<div class="popup__wrapper">
+				<div class="popup__content">
+					<button data-close type="button" class="popup__close">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+							<path d="M15.5492 1.79917C16.2814 1.06694 17.4686 1.06694 18.2008 1.79917C18.9331 2.5314 18.9331 3.71859 18.2008 4.45082L12.7069 9.94475C12.6764 9.97525 12.6764 10.0247 12.7069 10.0552L18.2008 15.5492C18.9331 16.2814 18.9331 17.4686 18.2008 18.2008C17.4686 18.9331 16.2814 18.9331 15.5492 18.2008L10.0552 12.7069C10.0247 12.6764 9.97525 12.6764 9.94475 12.7069L4.45082 18.2008C3.71859 18.9331 2.5314 18.9331 1.79917 18.2008C1.06694 17.4686 1.06694 16.2814 1.79917 15.5492L7.29312 10.0552C7.32362 10.0247 7.32362 9.97525 7.29312 9.94475L1.79917 4.45082C1.06694 3.71859 1.06694 2.5314 1.79917 1.79917C2.5314 1.06694 3.71859 1.06694 4.45082 1.79917L9.94475 7.29312C9.97525 7.32362 10.0247 7.32362 10.0552 7.29312L15.5492 1.79917Z" fill="#FE5D37" />
+						</svg>
+					</button>
+					<div class="popup__text">
+						<div class="popup__main-text">
+							<p>
+								Хотите узнать больше о наших курсах и программах?
+								Позвоните или напишите нам прямо сейчас — и мы поможем подобрать обучение именно для вас!
+							</p>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Телефоны</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item"><a href="tel:998946485259" class="popup__link-phone">+998 94 648 52 59</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777572" class="popup__link-phone">+998 90 777 75 72</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777571" class="popup__link-phone">+998 90 777 75 71</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Почта</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<a href="mailto:formulauspeha@gmail.com" class="popup__link-mail">formulauspeha@gmail.com</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Адрес</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<p>ул. Шота Руставели, 75А, г. Ташкент</p>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Соцсети</h2>
+							</div>
+							<div class="popup__socials socials">
+								<ul class="socials__list">
+									<li class="socials__item">
+										<a href="https://www.instagram.com/" class="socials__link-icon">
+											<svg class="socials__inst-circle-icon">
+												<use xlink:href="img/icons/icons.svg#inst-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.facebook.com/" class="socials__link-icon">
+											<svg class="socials__face-circle-icon">
+												<use xlink:href="img/icons/icons.svg#face-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://web.telegram.org/" class="socials__link-icon">
+											<svg class="socials__tel-circle-icon">
+												<use xlink:href="img/icons/icons.svg#tel-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://x.com/" class="socials__link-icon">
+											<svg class="socials__twit-circle-icon">
+												<use xlink:href="img/icons/icons.svg#twit-circle"></use>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="popup-teach-contacts" aria-hidden="true" class="popup">
+			<div class="popup__wrapper">
+				<div class="popup__content">
+					<button data-close type="button" class="popup__close">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+							<path d="M15.5492 1.79917C16.2814 1.06694 17.4686 1.06694 18.2008 1.79917C18.9331 2.5314 18.9331 3.71859 18.2008 4.45082L12.7069 9.94475C12.6764 9.97525 12.6764 10.0247 12.7069 10.0552L18.2008 15.5492C18.9331 16.2814 18.9331 17.4686 18.2008 18.2008C17.4686 18.9331 16.2814 18.9331 15.5492 18.2008L10.0552 12.7069C10.0247 12.6764 9.97525 12.6764 9.94475 12.7069L4.45082 18.2008C3.71859 18.9331 2.5314 18.9331 1.79917 18.2008C1.06694 17.4686 1.06694 16.2814 1.79917 15.5492L7.29312 10.0552C7.32362 10.0247 7.32362 9.97525 7.29312 9.94475L1.79917 4.45082C1.06694 3.71859 1.06694 2.5314 1.79917 1.79917C2.5314 1.06694 3.71859 1.06694 4.45082 1.79917L9.94475 7.29312C9.97525 7.32362 10.0247 7.32362 10.0552 7.29312L15.5492 1.79917Z" fill="#FE5D37" />
+						</svg>
+					</button>
+					<div class="popup__text">
+						<div class="popup__main-text">
+							<p>
+								Хотите стать учителем нашего учебного центра?
+								Позвоните или напишите нам прямо сейчас — и получите подробную информацию о вакансиях и возможностях
+								работы в нашем центре. Мы рады новым талантам!
+							</p>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Телефоны</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item"><a href="tel:998946485259" class="popup__link-phone">+998 94 648 52 59</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777572" class="popup__link-phone">+998 90 777 75 72</a>
+								</li>
+								<li class="popup__item"><a href="tel:998907777571" class="popup__link-phone">+998 90 777 75 71</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Почта</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<a href="mailto:formulauspeha@gmail.com" class="popup__link-mail">formulauspeha@gmail.com</a>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Адрес</h2>
+							</div>
+							<ul class="popup__list">
+								<li class="popup__item">
+									<p>ул. Шота Руставели, 75А, г. Ташкент</p>
+								</li>
+							</ul>
+						</div>
+						<div class="popup__info-item">
+							<div class="popup__title">
+								<h2>Соцсети</h2>
+							</div>
+							<div class="popup__socials socials">
+								<ul class="socials__list">
+									<li class="socials__item">
+										<a href="https://www.instagram.com/" class="socials__link-icon">
+											<svg class="socials__inst-circle-icon">
+												<use xlink:href="img/icons/icons.svg#inst-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.facebook.com/" class="socials__link-icon">
+											<svg class="socials__face-circle-icon">
+												<use xlink:href="img/icons/icons.svg#face-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://web.telegram.org/" class="socials__link-icon">
+											<svg class="socials__tel-circle-icon">
+												<use xlink:href="img/icons/icons.svg#tel-circle"></use>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="https://x.com/" class="socials__link-icon">
+											<svg class="socials__twit-circle-icon">
+												<use xlink:href="img/icons/icons.svg#twit-circle"></use>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<main class="page">
+			<section class="our-class">
+				<div class="our-class__content">
+					<div class="our-class__slider swiper">
+						<div class="our-class__wrapper swiper-wrapper">
+							<div class="our-class__slide slide-our-class swiper-slide">
+								<div class="slide-our-class__image-item">
+									<img src="img/main/1-our-class/carousel-1.webp" alt="The picture of " class="slide-our-class__image">
+								</div>
+								<div class="slide-our-class__info-contents">
+									<div class="slide-our-class__title">
+										<h1>Развитие и подготовка детей дошкольного возраста</h1>
+									</div>
+									<div class="slide-our-class__text">
+										<p>
+											Обучение чтению, математике и логике в игровой форме для
+											гармоничного развития.
+										</p>
+									</div>
+									<div class="slide-our-class__link-items">
+										<a href="#" class="slide-our-class__btn-learn btn-learn">Узнать больше</a>
+										<a href="#" class="slide-our-class__btn-classes">Наши занятия</a>
+									</div>
+								</div>
+							</div>
+							<div class="our-class__slide slide-our-class swiper-slide">
+								<div class="slide-our-class__image-item">
+									<img src="img/main/1-our-class/carousel-2.webp" alt="The picture of " class="slide-our-class__image">
+								</div>
+								<div class="slide-our-class__info-contents">
+									<div class="slide-our-class__title">
+										<h2>Дополнительные занятия — уверенные результаты</h2>
+									</div>
+									<div class="slide-our-class__text">
+										<p>
+											Индивидуальный подход, внимание к каждому ученику и видимый прогресс уже через
+											месяц.
+										</p>
+									</div>
+									<div class="slide-our-class__link-items">
+										<a href="#" class="slide-our-class__btn-learn btn-learn">Узнать больше</a>
+										<a href="#" class="slide-our-class__btn-classes">Наши занятия</a>
+									</div>
+								</div>
+							</div>
+							<div class="our-class__slide slide-our-class swiper-slide">
+								<div class="slide-our-class__image-item">
+									<img src="img/main/1-our-class/carousel-3.webp" alt="The picture of " class="slide-our-class__image">
+								</div>
+								<div class="slide-our-class__info-contents">
+									<div class="slide-our-class__title">
+										<h2>Мы готовим старшеклассников к экзаменам и поступлению в ВУЗы</h2>
+									</div>
+									<div class="slide-our-class__text">
+										<p>
+											Индивидуальные занятия — всё, что нужно для успешного старта в студенческую жизнь.
+										</p>
+									</div>
+									<div class="slide-our-class__link-items">
+										<a href="#" class="slide-our-class__btn-learn btn-learn">Узнать больше</a>
+										<a href="#" class="slide-our-class__btn-classes">Наши занятия</a>
+									</div>
+								</div>
+							</div>
+							<div class="our-class__slide slide-our-class swiper-slide">
+								<div class="slide-our-class__image-item">
+									<img src="img/main/1-our-class/carousel-4.webp" alt="The picture of " class="slide-our-class__image">
+								</div>
+								<div class="slide-our-class__info-contents">
+									<div class="slide-our-class__title">
+										<h2>Учите русский через живое общение.</h2>
+									</div>
+									<div class="slide-our-class__text">
+										<p>
+											Наши уроки построены так, чтобы вы сразу использовали
+											язык в реальных ситуациях: диалоги, упражнения и разговорная речь.
+										</p>
+									</div>
+									<div class="slide-our-class__link-items">
+										<a href="#" class="slide-our-class__btn-learn btn-learn">Узнать больше</a>
+										<a href="#" class="slide-our-class__btn-classes">Наши занятия</a>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-class__controlls">
+							<button type="button" class="our-class__arrow our-class__arrow--left">
+								<svg class="our-class__arrow-left-icon">
+									<use xlink:href="img/icons/icons.svg#check-arrow-left"></use>
+								</svg>
+							</button>
+							<button type="button" class="our-class__arrow our-class__arrow--right">
+								<svg class="our-class__arrow-right-icon">
+									<use xlink:href="img/icons/icons.svg#check-arrow-right"></use>
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+			</section>
+			<div class="about-us">
+				<div class="about-us__container">
+					<div class="about-us__picture-items  _anim-items _anim-no-hide">
+						<div class="about-us__image-item">
+							<img src="img/main/0-about-us/image.webp" alt="The picture of a teacher and pupils in the classroom" class="about-us__image">
+						</div>
+						<div class="about-us__icon-item">
+							<img src="img/main/0-about-us/group-icons.svg" alt="The picture of different icons set" class="about-us__icon">
+						</div>
+					</div>
+					<div class="about-us__blocktitles blocktitles blocktitles__rightmod">
+						<div class="blocktitles__title blocktitles__title-rightmod _anim-items _anim-no-hide">
+							<h2>О нас</h2>
+						</div>
+						<div class="blocktitles__text blocktitles__text-rightmod _anim-items _anim-no-hide">
+							<p>
+								Наш учебный центр — это место, где знания становятся доступными и интересными. Мы помогаем
+								детям, школьникам и взрослым достигать своих целей в учёбе и развиваться всесторонне.
+								Наши учителя — профессионалы, которые умеют объяснять просто и увлекательно.
+								Мы создаём тёплую атмосферу, где каждый ученик чувствует себя уверенно и получает поддержку.
+							</p>
+						</div>
+						<div class="blocktitles__btn-learn-about _anim-items _anim-no-hide">
+							<a href="about.html" class="blocktitles__btn-learn btn-learn">Узнать
+								больше
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="our-facilities">
+				<div class="our-facilities__container">
+					<div class="our-facilities__blocktitles blocktitles">
+						<div class="blocktitles__title _anim-items _anim-no-hide">
+							<h2>Удобства нашего центра</h2>
+						</div>
+						<div class="blocktitles__text _anim-items _anim-no-hide">
+							<p>
+								Мы создали комфортные условия для эффективного обучения: современные классы, уютные аудитории,
+								удобные рабочие места и современное оборудование - чтобы детям и взрослым
+								было комфортно учиться вместе.
+							</p>
+						</div>
+					</div>
+					<div class="our-facilities__card-items">
+						<div class="our-facilities__card-item _anim-items _anim-no-hide">
+							<div class="facilties-card purple-mod">
+								<div class="facilties-card__image-item">
+									<img src="img/main/2-facilities/classes.svg" alt="The picture of faciltiy's icon" class="facilties-card__image">
+								</div>
+								<div class="facilties-card__image-white-item">
+									<img src="img/main/2-facilities/classes-white.svg" alt="The picture of faciltiy's icon" class="facilties-card__image-colored">
+								</div>
+								<div class="facilties-card__body">
+									<div class="facilties-card__title">
+										<h3>Удобные классы</h3>
+									</div>
+									<div class="facilties-card__text">
+										<p>Удобные рабочие места для каждого ученика</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-facilities__card-item _anim-items _anim-no-hide">
+							<div class="facilties-card blue-mod">
+								<div class="facilties-card__image-item">
+									<img src="img/main/2-facilities/library.svg" alt="The picture of faciltiy's icon" class="facilties-card__image">
+								</div>
+								<div class="facilties-card__image-white-item">
+									<img src="img/main/2-facilities/library-white.svg" alt="The picture of faciltiy's icon" class="facilties-card__image-colored">
+								</div>
+								<div class="facilties-card__body">
+									<div class="facilties-card__title">
+										<h3>Мини-библиотека</h3>
+									</div>
+									<div class="facilties-card__text">
+										<p>Мини-библиотека с полезными книгами и материалами.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-facilities__card-item _anim-items _anim-no-hide">
+							<div class="facilties-card orange-mod">
+								<div class="facilties-card__image-item">
+									<img src="img/main/2-facilities/wardrobe.svg" alt="The picture of faciltiy's icon" class="facilties-card__image">
+								</div>
+								<div class="facilties-card__image-white-item">
+									<img src="img/main/2-facilities/wardrobe-white.svg" alt="The picture of faciltiy's icon" class="facilties-card__image-colored">
+								</div>
+								<div class="facilties-card__body">
+									<div class="facilties-card__title">
+										<h3>Личные ячейки</h3>
+									</div>
+									<div class="facilties-card__text">
+										<p>Надёжное место для личных вещей каждого ученика</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-facilities__card-item _anim-items _anim-no-hide">
+							<div class="facilties-card yellow-mod">
+								<div class="facilties-card__image-item">
+									<img src="img/main/2-facilities/facilities.svg" alt="The picture of faciltiy's icon" class="facilties-card__image">
+								</div>
+								<div class="facilties-card__image-white-item">
+									<img src="img/main/2-facilities/facilities-white.svg" alt="The picture of faciltiy's icon" class="facilties-card__image-colored">
+								</div>
+								<div class="facilties-card__body">
+									<div class="facilties-card__title">
+										<h3>Уютная атмосфера</h3>
+									</div>
+									<div class="facilties-card__text">
+										<p>Комфортное обучение благодаря качественному свету и вентиляции</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-facilities__card-item _anim-items _anim-no-hide">
+							<div class="facilties-card green-mod">
+								<div class="facilties-card__image-item">
+									<img src="img/main/2-facilities/wash-hand.svg" alt="The picture of faciltiy's icon" class="facilties-card__image">
+								</div>
+								<div class="facilties-card__image-white-item">
+									<img src="img/main/2-facilities/wash-hand--white.svg" alt="The picture of faciltiy's icon" class="facilties-card__image-colored">
+								</div>
+								<div class="facilties-card__body">
+									<div class="facilties-card__title">
+										<h3>Комнаты гигиены</h3>
+									</div>
+									<div class="facilties-card__text">
+										<p>Чистые и удобные помещения для личной гигиены</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="our-facilities__card-item _anim-items _anim-no-hide">
+							<div class="facilties-card pink-mod">
+								<div class="facilties-card__image-item">
+									<img src="img/main/2-facilities/cooler.svg" alt="The picture of faciltiy's icon" class="facilties-card__image">
+								</div>
+								<div class="facilties-card__image-white-item">
+									<img src="img/main/2-facilities/cooler-white.svg" alt="The picture of faciltiy's icon" class="facilties-card__image-colored">
+								</div>
+								<div class="facilties-card__body">
+									<div class="facilties-card__title">
+										<h3>Фильтрованная вода</h3>
+									</div>
+									<div class="facilties-card__text">
+										<p>Фильтрованная вода всегда под рукой во время занятий</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="our-work">
+				<div class="our-work__container">
+					<div class="our-work__blocktitles blocktitles blocktitles__leftmod">
+						<div class="blocktitles__title blocktitles__title-leftmod _anim-items _anim-no-hide">
+							<h2>Узнайте больше о нашей работе и культурной деятельности</h2>
+						</div>
+						<div class="blocktitles__text blocktitles__text-leftmod _anim-items _anim-no-hide">
+							<p>
+								Узнайте больше о нашей работе и культурной деятельности нашего учебного центра. Мы стремимся
+								объединять профессиональные достижения с творческими инициативами, создавая пространство для
+								развития, обмена опытом и вдохновения.
+							</p>
+							<p>
+								Наш учебный центр — это больше, чем просто обучение. Здесь знания соединяются с культурой, а
+								образование становится ярким и вдохновляющим. Мы создаём пространство, где каждый ребёнок и
+								взрослый может не только освоить новые навыки, но и прикоснуться к миру творчества и
+								самовыражения.
+							</p>
+						</div>
+						<div class="blocktitles__btn-learn-work _anim-items _anim-no-hide">
+							<a href="culture.html" class="blocktitles__btn-learn btn-learn">Узнать
+								больше
+							</a>
+						</div>
+					</div>
+					<div class="our-work__content-items">
+						<div class="our-work__picture-main">
+							<div class="our-work__image-item-main _anim-items _anim-no-hide">
+								<img src="img/main/3-our-work/image-1.webp" alt="The picture of two pupils at the table" class="our-work__image our-work__image-main">
+							</div>
+						</div>
+						<div class="our-work__secondary-block">
+							<div class="our-work__image-item-secondary _anim-items _anim-no-hide">
+								<img src="img/main/3-our-work/image-2.webp" alt="The picture of children which play at the table" class="our-work__image our-work__image-secondary">
+							</div>
+							<div class="our-work__image-item-secondary _anim-items _anim-no-hide">
+								<img src="img/main/3-our-work/image-3.webp" alt="The picture of group of students at the table" class="our-work__image our-work__image-secondary">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="become">
+				<div class="become__container">
+					<div class="become__content">
+						<div class="become__image-item _anim-items _anim-no-hide">
+							<img src="img/main/4-become/become.webp" alt="The picture of teacher in a classroom" class="become__image">
+						</div>
+						<div class="become__blocktitles blocktitles blocktitles__rightmod">
+							<div class="blocktitles__title blocktitles__title-rightmod _anim-items _anim-no-hide">
+								<h2>Стань учителем</h2>
+							</div>
+							<div class="blocktitles__text blocktitles__text-rightmod _anim-items _anim-no-hide">
+								<p>
+									Мы приглашаем талантливых и увлечённых педагогов, готовых делиться своими знаниями и
+									вдохновлять учеников. В нашем центре ценят профессионализм, творческий подход и стремление к
+									развитию. Здесь вы сможете реализовать свой потенциал, получить поддержку коллег и работать в
+									комфортной атмосфере.
+								</p>
+								<p>Присоединяйтесь к нашей команде и помогайте формировать будущее вместе с нами!</p>
+							</div>
+							<div class="blocktitles__btn-become _anim-items _anim-no-hide">
+								<a href="teach.html" class="blocktitles__btn-learn btn-learn blocktitles__btn-learn-become">Начните
+									сейчас</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="our-courses">
+				<div class="our-courses__container">
+					<div class="our-courses__blocktitles blocktitles">
+						<div class="blocktitles__title _anim-items _anim-no-hide">
+							<h2>Наши курсы</h2>
+						</div>
+						<div class="blocktitles__text _anim-items _anim-no-hide">
+							<p>
+								В нашем учебном центре вы найдёте программы для разных возрастов и уровней подготовки. Мы
+								предлагаем курсы по школьным предметам, подготовке к экзаменам в <span>ВУЗ</span>ы и изучению
+								русского языка.
+							</p>
+						</div>
+					</div>
+					<div class="our-courses__card-items">
+						<div class="our-courses__card-item _anim-items _anim-no-hide">
+							<div class="corse-card">
+								<div class="corse-card__image-item">
+									<img src="img/main/5-our-courses/image-1.webp" alt="The picture of teacher with kids in a classroom" class="corse-card__image">
+								</div>
+								<div class="corse-card__body">
+									<div class="corse-card__title">
+										<h3>Готовимся к школе</h3>
+									</div>
+									<div class="corse-card__content">
+										<div class="corse-card__info-items">
+											<div class="corse-card__image-item-info">
+												<img src="img/main/5-our-courses/teach-1.webp" alt="The picture of teacher course" class="corse-card__image-info">
+											</div>
+											<div class="corse-card__name-items">
+												<div class="corse-card__title-item">
+													<h4>Елена</h4>
+												</div>
+												<span>Учитель</span>
+											</div>
+										</div>
+										<div class="corse-card__price-item">
+											<span>500.000</span>
+										</div>
+									</div>
+									<ul class="corse-card__list-data">
+										<li class="corse-card__item corse-card__item-age">
+											<p>Возраст:</p>
+											<span>5-7 лет</span>
+										</li>
+										<li class="corse-card__item corse-card__item-time">
+											<p>Время:</p>
+											<span>10:30</span>
+										</li>
+										<li class="corse-card__item corse-card__item-quantaty">
+											<p>Количество:</p>
+											<span>10 - 12 чел.</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="our-courses__card-item _anim-items _anim-no-hide">
+							<div class="corse-card">
+								<div class="corse-card__image-item">
+									<img src="img/main/5-our-courses/image-2.webp" alt="The picture of teacher with kids in a classroom" class="corse-card__image">
+								</div>
+								<div class="corse-card__body">
+									<div class="corse-card__title">
+										<h3>Знания +</h3>
+									</div>
+									<div class="corse-card__content">
+										<div class="corse-card__info-items">
+											<div class="corse-card__image-item-info">
+												<img src="img/main/5-our-courses/teach-2.webp" alt="The picture of teacher course" class="corse-card__image-info">
+											</div>
+											<div class="corse-card__name-items">
+												<div class="corse-card__title-item">
+													<h4>Алишер</h4>
+												</div>
+												<span>Учитель</span>
+											</div>
+										</div>
+										<div class="corse-card__price-item">
+											<span>650.000</span>
+										</div>
+									</div>
+									<ul class="corse-card__list-data">
+										<li class="corse-card__item corse-card__item-age">
+											<p>Возраст:</p>
+											<span>7-16 лет</span>
+										</li>
+										<li class="corse-card__item corse-card__item-time">
+											<p>Время:</p>
+											<span>09:30</span>
+										</li>
+										<li class="corse-card__item corse-card__item-quantaty">
+											<p>Количество:</p>
+											<span>10 - 12 чел.</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="our-courses__card-item _anim-items _anim-no-hide">
+							<div class="corse-card">
+								<div class="corse-card__image-item">
+									<img src="img/main/5-our-courses/image-3.webp" alt="The picture of teacher with kids in a classroom" class="corse-card__image">
+								</div>
+								<div class="corse-card__body">
+									<div class="corse-card__title">
+										<h3>Абитуриент</h3>
+									</div>
+									<div class="corse-card__content">
+										<div class="corse-card__info-items">
+											<div class="corse-card__image-item-info">
+												<img src="img/main/5-our-courses/teach-3.webp" alt="The picture of teacher course" class="corse-card__image-info">
+											</div>
+											<div class="corse-card__name-items">
+												<div class="corse-card__title-item">
+													<h4>Камила</h4>
+												</div>
+												<span>Учитель</span>
+											</div>
+										</div>
+										<div class="corse-card__price-item">
+											<span>950.000</span>
+										</div>
+									</div>
+									<ul class="corse-card__list-data">
+										<li class="corse-card__item corse-card__item-age">
+											<p>Возраст:</p>
+											<span>16-18 лет</span>
+										</li>
+										<li class="corse-card__item corse-card__item-time">
+											<p>Время:</p>
+											<span>16:30</span>
+										</li>
+										<li class="corse-card__item corse-card__item-quantaty">
+											<p>Количество:</p>
+											<span>10 - 12 чел.</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="our-courses__card-item _anim-items _anim-no-hide">
+							<div class="corse-card">
+								<div class="corse-card__image-item">
+									<img src="img/main/5-our-courses/image-4.webp" alt="The picture of teacher with kids in a classroom" class="corse-card__image">
+								</div>
+								<div class="corse-card__body">
+									<div class="corse-card__title">
+										<h3>Русский <span>PRO</span></h3>
+									</div>
+									<div class="corse-card__content">
+										<div class="corse-card__info-items">
+											<div class="corse-card__image-item-info">
+												<img src="img/main/5-our-courses/teach-4.webp" alt="The picture of teacher course" class="corse-card__image-info">
+											</div>
+											<div class="corse-card__name-items">
+												<div class="corse-card__title-item">
+													<h4>Павел</h4>
+												</div>
+												<span>Учитель</span>
+											</div>
+										</div>
+										<div class="corse-card__price-item">
+											<span>900.000</span>
+										</div>
+									</div>
+									<ul class="corse-card__list-data">
+										<li class="corse-card__item corse-card__item-age">
+											<p>Возраст:</p>
+											<span>16 +</span>
+										</li>
+										<li class="corse-card__item corse-card__item-time">
+											<p>Время:</p>
+											<span>18:30</span>
+										</li>
+										<li class="corse-card__item corse-card__item-quantaty">
+											<p>Количество:</p>
+											<span>10 - 12 чел.</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="teachers">
+				<div class="teachers__container">
+					<div class="teachers__blocktitles blocktitles">
+						<div class="blocktitles__title _anim-items _anim-no-hide">
+							<h2>Наши преподаватели</h2>
+						</div>
+						<div class="blocktitles__text _anim-items _anim-no-hide">
+							<p>
+								В нашем учебном центре работают опытные и внимательные педагоги, которые помогают каждому
+								ученику раскрыть свой потенциал. Наши учителя не только обладают высоким уровнем знаний, но и
+								умеют находить подход к каждому ребёнку. Они делают занятия интересными, понятными и
+								результативными.
+							</p>
+						</div>
+					</div>
+					<div class="teachers__card-items">
+						<div class="teachers__card-item _anim-items _anim-no-hide">
+							<div class="card-teach">
+								<div class="card-teach__image-item">
+									<img src="img/main/6-our-teachers/image-1.webp" alt="The picture of our teacher" class="card-teach__image">
+								</div>
+								<div class="card-teach__body">
+									<div class="card-teach__title">
+										<h3>Камила</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="teachers__card-item _anim-items _anim-no-hide">
+							<div class="card-teach">
+								<div class="card-teach__image-item">
+									<img src="img/main/6-our-teachers/image-4.webp" alt="The picture of our teacher" class="card-teach__image">
+								</div>
+								<div class="card-teach__body">
+									<div class="card-teach__title">
+										<h3>Алишер</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="teachers__card-item _anim-items _anim-no-hide">
+							<div class="card-teach">
+								<div class="card-teach__image-item">
+									<img src="img/main/6-our-teachers/image-3.webp" alt="The picture of our teacher" class="card-teach__image">
+								</div>
+								<div class="card-teach__body">
+									<div class="card-teach__title">
+										<h3>Елена</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="teachers__card-item _anim-items _anim-no-hide">
+							<div class="card-teach">
+								<div class="card-teach__image-item">
+									<img src="img/main/6-our-teachers/image-2.webp" alt="The picture of our teacher" class="card-teach__image">
+								</div>
+								<div class="card-teach__body">
+									<div class="card-teach__title">
+										<h3>Павел</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="reviews">
+				<div class="reviews__container">
+					<div class="reviews__blocktitles blocktitles">
+						<div class="blocktitles__title _anim-items _anim-no-hide">
+							<h2>Отзывы наших клиентов</h2>
+						</div>
+						<div class="blocktitles__text _anim-items _anim-no-hide">
+							<p>
+								Наши ученики уже достигли успехов вместе с нами! Их истории вдохновляют, а отзывы подтверждают
+								качество обучения. Присоединяйтесь — возможно, следующий отзыв будет о ваших результатах!
+							</p>
+						</div>
+					</div>
+					<div class="reviews__content-items _anim-items _anim-no-hide">
+						<div class="reviews__slider swiper">
+							<div class="reviews__wrapper swiper-wrapper">
+								<div class="reviews__slide slide-reviews swiper-slide">
+									<div class="slide-reviews__text">
+										<p>
+											Спасибо учебному центру за профессиональный подход! Ребёнок ходит на занятия с
+											удовольствием, а главное — появились заметные результаты в школе. Очень довольны и
+											планируем продолжать!
+										</p>
+									</div>
+									<div class="slide-reviews__content">
+										<div class="slide-reviews__info-contet">
+											<div class="slide-reviews__image-item">
+												<img src="img/main/7-reviews/image-1.webp" alt="The picture of beautiful woman" class="slide-reviews__image">
+											</div>
+											<div class="slide-reviews__data">
+												<div class="slide-reviews__title">
+													<h3>Диля</h3>
+												</div>
+												<div class="slide-reviews__text-item">
+													<p>менеджер</p>
+												</div>
+											</div>
+										</div>
+										<div class="slide-reviews__image-item-quotes">
+											<img src="img/main/7-reviews/quotes.svg" alt="The icon of orange quotes" class="slide-reviews__image-quotes">
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide slide-reviews swiper-slide">
+									<div class="slide-reviews__text">
+										<p>
+											Здесь объясняют понятно и интересно. Раньше математика казалась сложной, а сейчас я
+											даже
+											получаю удовольствие от решения задач. Спасибо учителям за поддержку!
+										</p>
+									</div>
+									<div class="slide-reviews__content">
+										<div class="slide-reviews__info-contet">
+											<div class="slide-reviews__image-item">
+												<img src="img/main/7-reviews/image-2.webp" alt="The picture of schoolboy which sitting at the table" class="slide-reviews__image">
+											</div>
+											<div class="slide-reviews__data">
+												<div class="slide-reviews__title">
+													<h3>Алексей</h3>
+												</div>
+												<div class="slide-reviews__text-item">
+													<p>ученик</p>
+												</div>
+											</div>
+										</div>
+										<div class="slide-reviews__image-item-quotes">
+											<img src="img/main/7-reviews/quotes.svg" alt="The icon of orange quotes" class="slide-reviews__image-quotes">
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide slide-reviews swiper-slide">
+									<div class="slide-reviews__text">
+										<p>
+											Занятия помогли подготовиться к экзаменам в вуз. Преподаватели всё разъясняют доступно,
+											дают полезные советы и материалы. Без этого центра поступить было бы намного сложнее!
+										</p>
+									</div>
+									<div class="slide-reviews__content">
+										<div class="slide-reviews__info-contet">
+											<div class="slide-reviews__image-item">
+												<img src="img/main/7-reviews/image-3.webp" alt="The picture of schoolboy which sitting at the table" class="slide-reviews__image">
+											</div>
+											<div class="slide-reviews__data">
+												<div class="slide-reviews__title">
+													<h3>Дамир</h3>
+												</div>
+												<div class="slide-reviews__text-item">
+													<p>студент</p>
+												</div>
+											</div>
+										</div>
+										<div class="slide-reviews__image-item-quotes">
+											<img src="img/main/7-reviews/quotes.svg" alt="The icon of orange quotes" class="slide-reviews__image-quotes">
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide slide-reviews swiper-slide">
+									<div class="slide-reviews__text">
+										<p>
+											Очень нравится атмосфера — ребёнок идёт на занятия с радостью. Учителя добрые и
+											внимательные, находят подход к каждому. Видно, что работают с любовью к детям!
+										</p>
+									</div>
+									<div class="slide-reviews__content">
+										<div class="slide-reviews__info-contet">
+											<div class="slide-reviews__image-item">
+												<img src="img/main/7-reviews/image-4.webp" alt="The picture of schoolboy which sitting at the table" class="slide-reviews__image">
+											</div>
+											<div class="slide-reviews__data">
+												<div class="slide-reviews__title">
+													<h3>Никита</h3>
+												</div>
+												<div class="slide-reviews__text-item">
+													<p>програмист</p>
+												</div>
+											</div>
+										</div>
+										<div class="slide-reviews__image-item-quotes">
+											<img src="img/main/7-reviews/quotes.svg" alt="The icon of orange quotes" class="slide-reviews__image-quotes">
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide slide-reviews swiper-slide">
+									<div class="slide-reviews__text">
+										<p>
+											Отличный центр! Профессиональные педагоги, удобные классы и результативное обучение.
+											Рекомендую всем!
+										</p>
+									</div>
+									<div class="slide-reviews__content">
+										<div class="slide-reviews__info-contet">
+											<div class="slide-reviews__image-item">
+												<img src="img/main/7-reviews/image-5.webp" alt="The picture of schoolboy which sitting at the table" class="slide-reviews__image">
+											</div>
+											<div class="slide-reviews__data">
+												<div class="slide-reviews__title">
+													<h3>Эльмира</h3>
+												</div>
+												<div class="slide-reviews__text-item">
+													<p>дизайнер</p>
+												</div>
+											</div>
+										</div>
+										<div class="slide-reviews__image-item-quotes">
+											<img src="img/main/7-reviews/quotes.svg" alt="The icon of orange quotes" class="slide-reviews__image-quotes">
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide slide-reviews swiper-slide">
+									<div class="slide-reviews__text">
+										<p>
+											Я пришёл в учебный центр, чтобы подтянуть русский язык, и был приятно удивлён уровнем
+											преподавания. Всё объясняют доступно. Уже через пару месяцев заметил реальный прогресс!
+										</p>
+									</div>
+									<div class="slide-reviews__content">
+										<div class="slide-reviews__info-contet">
+											<div class="slide-reviews__image-item">
+												<img src="img/main/7-reviews/image-6.webp" alt="The picture of schoolboy which sitting at the table" class="slide-reviews__image">
+											</div>
+											<div class="slide-reviews__data">
+												<div class="slide-reviews__title">
+													<h3>Ильяс</h3>
+												</div>
+												<div class="slide-reviews__text-item">
+													<p>ученик</p>
+												</div>
+											</div>
+										</div>
+										<div class="slide-reviews__image-item-quotes">
+											<img src="img/main/7-reviews/quotes.svg" alt="The icon of orange quotes" class="slide-reviews__image-quotes">
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="reviews__controlls">
+								<button type="button" class="reviews__arrow reviews__arrow--left">
+									<svg class="reviews__arrow-left-icon">
+										<use xlink:href="img/icons/icons.svg#arrow-left"></use>
+									</svg>
+								</button>
+								<button type="button" class="reviews__arrow reviews__arrow--right">
+									<svg class="reviews__arrow-right-icon">
+										<use xlink:href="img/icons/icons.svg#aroow-right"></use>
+									</svg>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer class="footer">
+			<div class="footer__container">
+				<div class="footer__widgets widgets">
+					<div class="widgets__info-items">
+						<div class="widgets__title">
+							<h2>Свяжитесь с нами</h2>
+						</div>
+						<ul class="widgets__list-adress">
+							<li>
+								<p>ул. Шота Руставели, 75А, г. Ташкент</p>
+							</li>
+							<li class="widgets__item"><a href="tel:998946485259" class="widgets__link widgets__link-phone">+998 94
+									648 52 59</a></li>
+							<li class="widgets__item"><a href="mailto:ganicus8098@gmail.com" class="widgets__link widgets__link-email">ganicus8098@gmail.com</a></li>
+						</ul>
+						<div class="widgets__socials socials">
+							<ul class="socials__list">
+								<li class="socials__item">
+									<a href="https://www.instagram.com/" class="socials__link">
+										<svg class="socials__instagram-icon">
+											<use xlink:href="img/icons/icons.svg#inst-circle"></use>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://www.facebook.com/" class="socials__link">
+										<svg class="socials__facebook-icon">
+											<use xlink:href="img/icons/icons.svg#face-circle"></use>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://web.telegram.org/" class="socials__link">
+										<svg class="socials__telegram-icon">
+											<use xlink:href="img/icons/icons.svg#tel-circle"></use>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://x.com/" class="socials__link">
+										<svg class="socials__twitter-icon">
+											<use xlink:href="img/icons/icons.svg#twit-circle"></use>
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="widgets__link-items">
+						<div class="widgets__title">
+							<h2>Быстрые ссылки</h2>
+						</div>
+						<ul class="widgets__list">
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">О
+									нас</a></li>
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">Наши
+									услуги</a></li>
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">Политика
+									конфиденциальности</a></li>
+							<li class="widgets__item widgets__item-info"><a href="#" class="widgets__link widgets__link-info">Условия
+									и положения</a>
+							</li>
+						</ul>
+					</div>
+					<div class="widgets__newsletter-items">
+						<div class="widgets__title widgets__title-newsletter">
+							<h2>Рассылка новостей</h2>
+						</div>
+						<div class="widgets__text">
+							<p>Развивайтесь каждый день! Подпишитесь на рассылку и начните получать полезные материалы уже завтра.
+							</p>
+						</div>
+						<div class="widgets__search">
+							<div class="widgets__form">
+								<form class="form" action="#" method="get">
+									<div class="form__mail-item">
+										<input autocomplete="off" data-error="Введен не верный E-mail" data-required="email" type="text" name="form[]" placeholder="Ваша почта" class="input">
+									</div>
+									<button class="form__btn-submit btn-submit" type="submit">Регистрация</button>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__line-item"></div>
+				<div class="footer__basement">
+					<div class="footer__info-content">
+						<a href="#" class="footer__link-name">Формула Успеха</a>
+						<div class="footer__text">
+							<p>Все права защищены.</p>
+						</div>
+						<div class="footer__text-item">
+							<p>Разработано</p>
+							<a href="https://ganicus8098.github.io/my-portfo/" class="footer__link-dev">
+								<div class="footer__image-item">
+									<img src="img/footer/dev-logo.svg" alt="The picture of web-site developer company" class="footer__image">
+								</div>
+							</a>
+						</div>
+					</div>
+					<div class="footer__info-items info-items">
+						<ul class="info-items__list">
+							<li class="info-items__items">
+								<a href="#" class="info-items__link">Главная</a>
+							</li>
+							<li class="info-items__items">
+								<a href="error.html" class="info-items__link">Файлы cookie</a>
+							</li>
+							<li class="info-items__items">
+								<a href="error.html" class="info-items__link">Помощь</a>
+							</li>
+							<li class="info-items__items">
+								<a href="error.html" class="info-items__link">
+									<span>FQA</span>s
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js?_v=20250907221955"></script>
+</body>
+
+</html>
